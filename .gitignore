@@ -1,0 +1,75 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -------------------------
+# IDE / Editors
+# -------------------------
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project-specific outputs
+# -------------------------
+# Generated PDFs
+output/pdf/
+*.pdf
+
+# Generated Excel files
+output/excel/
+*.xlsx
+
+# Final ZIP archives
+output/final/
+*.zip
+
+# Temporary extracted PDFs
+extracted/
+temp/
+tmp/
+
+# -------------------------
+# Configs (optional)
+# -------------------------
+# If config.ini contains secrets, uncomment:
+# config.ini
+
+# -------------------------
+# Build / Dist
+# -------------------------
+build/
+dist/
+
+# Ignore all data folders and generated files
+data/input/*
+data/output/pdf/*
+data/output/excel/*
+data/output/final/*
+data/pdf/*
+simple_example/
+
